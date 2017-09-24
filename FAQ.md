@@ -1,6 +1,6 @@
 # FAQ
 ## How to specify custom MathJax?
-VNote supports a configuration `[web]/mathjax_javascript` which specify the location of the MathJax and its configuration to use. The default value may look like this:
+VNote supports a configuration `[web]/mathjax_javascript` which specifies the location of the MathJax and its configuration to use. The default value may look like this:
 
 ```ini
 [web]
