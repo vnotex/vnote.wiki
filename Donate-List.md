@@ -4,3 +4,4 @@ Thank you so much for your donations!
 - bli***@sina.com, 20.00 CNY
 - 132***@qq.com, 12.12 CNY
 - qim***@aliyun.com, 58.00 CNY
+- net***@126.com, 100.00 CNY
