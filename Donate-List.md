@@ -5,3 +5,5 @@ Thank you so much for your donations!
 - 132***@qq.com, 12.12 CNY
 - qim***@aliyun.com, 58.00 CNY
 - net***@126.com, 100.00 CNY
+- mls***@hotmail.com, 20.00 CNY
+- geo***@gmail.com, 88.88 CNY
