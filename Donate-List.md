@@ -7,3 +7,4 @@ Thank you so much for your donations!
 - net***@126.com, 100.00 CNY
 - mls***@hotmail.com, 20.00 CNY
 - geo***@gmail.com, 88.88 CNY
+- liy***@yeah.net, 12.88 CNY
