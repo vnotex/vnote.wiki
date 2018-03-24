@@ -8,3 +8,4 @@ Thank you so much for your donations!
 - mls***@hotmail.com, 20.00 CNY
 - geo***@gmail.com, 88.88 CNY
 - liy***@yeah.net, 12.88 CNY
+- sky***@vip.qq.com, 5.00 CNY
