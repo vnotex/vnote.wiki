@@ -9,3 +9,5 @@ Thank you so much for your donations!
 - geo***@gmail.com, 88.88 CNY
 - liy***@yeah.net, 12.88 CNY
 - sky***@vip.qq.com, 5.00 CNY
+- qim***@aliyun.com, 36.00 CNY
+- yin***@126.com, 5.10 CNY
