@@ -14,3 +14,4 @@ Thank you so much for your donations!
 - *路源, 20.00 CNY
 - *琦, 10.00 CNY
 - *翰林, 10.00 CNY
+- Ber***mas, 15.00 USD
