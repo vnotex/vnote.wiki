@@ -12,3 +12,5 @@ Thank you so much for your donations!
 - qim***@aliyun.com, 36.00 CNY
 - yin***@126.com, 5.10 CNY
 - *路源, 20.00 CNY
+- *琦, 10.00 CNY
+- *翰林, 10.00 CNY
