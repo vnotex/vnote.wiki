@@ -15,3 +15,4 @@ Thank you so much for your donations!
 - *琦, 10.00 CNY
 - *翰林, 10.00 CNY
 - Ber***mas, 15.00 USD
+- *为波, 19.99 CNY
