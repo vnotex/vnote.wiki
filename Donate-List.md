@@ -20,3 +20,5 @@ Thank you so much for your donations!
 - *贇杰, 30.00 CNY
 - *蓉蓉, 233.33 CNY
 - *青, 20.00 CNY
+- *白, 1.00 CNY
+- t*e, 10.00 CNY
