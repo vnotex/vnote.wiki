@@ -23,3 +23,5 @@ Thank you so much for your donations!
 - *白, 1.00 CNY
 - t*e, 10.00 CNY
 - *伟, 23.33 CNY
+- *松, 5.00 CNY
+- *哲, 50.00 CNY
