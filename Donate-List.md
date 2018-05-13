@@ -27,3 +27,4 @@ Thank you so much for your donations!
 - *哲, 50.00 CNY
 - T*g, 10.00 CNY
 - *O, 1.00 CNY
+- *:banana:, 15.00 CNY
