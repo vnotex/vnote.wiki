@@ -29,3 +29,5 @@ Thank you so much for your donations!
 - *O, 1.00 CNY
 - *:banana:, 15.00 CNY
 - D*n, 10.00 CNY
+- *诲喆, 42.00 CNY
+- *超, 5.61 CNY
