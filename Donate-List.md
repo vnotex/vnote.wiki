@@ -31,3 +31,4 @@ Thank you so much for your donations!
 - D*n, 10.00 CNY
 - *诲喆, 42.00 CNY
 - *超, 5.61 CNY
+- *李, 94.83 CNY
