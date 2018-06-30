@@ -34,3 +34,6 @@ Thank you so much for your donations!
 - *李, 94.83 CNY
 - *亮, 50.00 CNY
 - *辉, 20.00 CNY
+- *科良, 20.00 CNY
+- *健斌, 50.00 CNY
+- *云, 10.00 CNY
