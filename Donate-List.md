@@ -38,3 +38,4 @@ Thank you so much for your donations!
 - *健斌, 50.00 CNY
 - *云, 10.00 CNY
 - 范*x, 10.00 CNY
+- *阳, 10.00 CNY
