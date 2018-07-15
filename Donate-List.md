@@ -39,3 +39,4 @@ Thank you so much for your donations!
 - *云, 10.00 CNY
 - 范*x, 10.00 CNY
 - *阳, 10.00 CNY
+- B*L, 6.66 CNY
