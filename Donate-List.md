@@ -37,6 +37,8 @@ Thank you so much for your donations!
 - *科良, 20.00 CNY
 - *健斌, 50.00 CNY
 - *云, 10.00 CNY
-- 范*x, 10.00 CNY
-- *阳, 10.00 CNY
-- B*L, 6.66 CNY
+- 范*x, 10.00 CNY : 希望vnote越来越好！
+- *阳, 10.00 CNY : VNOTE 好赞 加油
+- B*L, 6.66 CNY : 感谢vnote,虽然微薄
+- *桥, 10.00 CNY : 加油！希望持续更新！
+- *罘, 10.00 CNY : 作为学生小支持一波
