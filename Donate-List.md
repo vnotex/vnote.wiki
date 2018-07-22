@@ -42,3 +42,8 @@ Thank you so much for your donations!
 - B*L, 6.66 CNY : 感谢vnote,虽然微薄
 - *桥, 10.00 CNY : 加油！希望持续更新！
 - *罘, 10.00 CNY : 作为学生小支持一波
+- *绒, 2.00 CNY
+- *C, 10.00 CNY
+- *超, 20.00 CNY
+- *泉, 20.00 CNY
+- l**k Skyarm, 5.00 CNY
