@@ -47,3 +47,8 @@ Thank you so much for your donations!
 - *超, 20.00 CNY
 - *泉, 20.00 CNY
 - l**k Skyarm, 5.00 CNY
+- ***Elliot, 10.00 CNY
+- Le*n, 2.00 CNY
+- *萌, 2.00 CNY
+- ***天红了花, 2.00 CNY
+- xay*, 5.00 CNY
