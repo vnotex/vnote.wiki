@@ -53,3 +53,5 @@ Thank you so much for your donations!
 - ***天红了花, 2.00 CNY
 - xay*, 5.00 CNY
 - ***(水哥), 5.00 CNY
+- *青, 10.00 CNY
+- *头, 5.00 CNY
