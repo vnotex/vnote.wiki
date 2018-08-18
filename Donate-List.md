@@ -58,3 +58,13 @@ Thank you so much for your donations!
 - *涛, 10.00 CNY : 请老大喝冰阔落，我提了个issue
 - *阳, 5.00 CNY : 试用VNote感觉不错~
 - *維, 35.00 CNY : 支持vnote项目
+- Le*n, 2.00 CNY
+- pu*p, 10.00 CNY
+- zhx***hui, 2.00 CNY
+- 走走道***了, 10.00 CNY
+- 刘*, 2.00 CNY
+- 范星S***x, 10.00 CNY
+- 安静的***, 10.00 CNY
+- 贾**, 2.00 CNY
+- Andri***yama, 10.00 CNY
+- *贵春, 12.00 CNY : 希望vnote越来越棒!
