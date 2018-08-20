@@ -68,3 +68,4 @@ Thank you so much for your donations!
 - 贾**, 2.00 CNY
 - Andri***yama, 10.00 CNY
 - *贵春, 12.00 CNY : 希望vnote越来越棒!
+- *越, 10.00 CNY
