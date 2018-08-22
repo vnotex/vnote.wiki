@@ -69,3 +69,5 @@ Thank you so much for your donations!
 - Andri***yama, 10.00 CNY
 - *贵春, 12.00 CNY : 希望vnote越来越棒!
 - *越, 10.00 CNY
+- 好昵称***册了, 2.00 CNY
+- *苗聪, 20.00 CNY : thank you for vnote
