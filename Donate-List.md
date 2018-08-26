@@ -71,3 +71,5 @@ Thank you so much for your donations!
 - *越, 10.00 CNY
 - 好昵称***册了, 2.00 CNY
 - *苗聪, 20.00 CNY : thank you for vnote
+- *鱼, 20.00 CNY
+- *3, 5.00 CNY
