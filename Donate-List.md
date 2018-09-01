@@ -73,3 +73,8 @@ Thank you so much for your donations!
 - *苗聪, 20.00 CNY : thank you for vnote
 - *鱼, 20.00 CNY
 - *3, 5.00 CNY
+- Zzz..., 5.00 CNY
+- 安静的***, 10.00 CNY
+- WGSpr***, 2.00 CNY
+- *超, 5.00 CNY
+- s***, 2.00 CNY
