@@ -79,3 +79,7 @@ Thank you so much for your donations!
 - *超, 5.00 CNY
 - s***, 2.00 CNY
 - Phil***terbrook, 20.00 USD
+- v*t, 20.00 CNY : 感谢开发，加油~~
+- *达, 10.24 CNY
+- *宗孝, 6.66 CNY
+- Z**, 5.00 CNY
