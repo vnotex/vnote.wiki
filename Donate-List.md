@@ -83,3 +83,12 @@ Thank you so much for your donations!
 - *达, 10.24 CNY
 - *宗孝, 6.66 CNY
 - Z**, 5.00 CNY
+- *帅, 16.00 CNY
+- *幻, 5.00 CNY
+- *一, 5.00 CNY
+- 管**, 10.00 CNY
+- 爱生活***, 1.00 CNY
+- 走走道****, 10.00 CNY
+- Kik***, 2.00 CNY
+- 侯*, 5.00 CNY
+- 北洋**, 10.00 CNY
