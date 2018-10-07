@@ -92,3 +92,5 @@ Thank you so much for your donations!
 - Kik***, 2.00 CNY
 - 侯*, 5.00 CNY
 - 北洋**, 10.00 CNY
+- *岩, 50.00 CNY
+- *奇, 20.00 CNY
