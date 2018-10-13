@@ -94,3 +94,4 @@ Thank you so much for your donations!
 - 北洋**, 10.00 CNY
 - *岩, 50.00 CNY
 - *奇, 20.00 CNY
+- *旺, 10.00 CNY
