@@ -95,3 +95,8 @@ Thank you so much for your donations!
 - *岩, 50.00 CNY
 - *奇, 20.00 CNY
 - *旺, 10.00 CNY
+- *勇, 20.00 CNY
+- *庚生, 10.00 CNY
+- *鬼, 36.00 CNY : 感谢分享vnote
+- *h, 30.00 CNY : 加油加油!
+- *川, 2.00 CNY
