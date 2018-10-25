@@ -102,3 +102,5 @@ Thank you so much for your donations!
 - *川, 2.00 CNY
 - n***, 50.00 CNY
 - w*t, 5.00 CNY
+- *勇, 20.00 CNY
+- *洪伟, 18.88 CNY
