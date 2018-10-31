@@ -104,3 +104,4 @@ Thank you so much for your donations!
 - w*t, 5.00 CNY
 - *勇, 20.00 CNY
 - *洪伟, 18.88 CNY
+- *川, 35.00 CNY : 第二次捐赠(上次微信)，开源万岁！
