@@ -100,8 +100,11 @@ Thank you so much for your donations!
 - *鬼, 36.00 CNY : 感谢分享vnote
 - *h, 30.00 CNY : 加油加油!
 - *川, 2.00 CNY
-- n***, 50.00 CNY
+- n**, 50.00 CNY
 - w*t, 5.00 CNY
 - *勇, 20.00 CNY
 - *洪伟, 18.88 CNY
 - *川, 35.00 CNY : 第二次捐赠(上次微信)，开源万岁！
+- n**, 10.00 CNY
+- *愉, 5.00 CNY
+- *政, 50.00 CNY : 加油，付出会有回报！
