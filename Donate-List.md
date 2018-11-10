@@ -109,3 +109,4 @@ Thank you so much for your donations!
 - *愉, 5.00 CNY
 - *政, 50.00 CNY : 加油，付出会有回报！
 - G*U, 10.00 CNY : VNote非常好用！
+- 飞*g, 10.00 CNY
