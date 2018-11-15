@@ -110,3 +110,6 @@ Thank you so much for your donations!
 - *政, 50.00 CNY : 加油，付出会有回报！
 - G*U, 10.00 CNY : VNote非常好用！
 - 飞*g, 10.00 CNY
+- *聪, 10.00 CNY : 用了一个月了，支持你，谢谢~
+- *彩胜， 10.00 CNY
+- *宗孝, 11.11 CNY : 感谢vnote大佬
