@@ -113,3 +113,4 @@ Thank you so much for your donations!
 - *聪, 10.00 CNY : 用了一个月了，支持你，谢谢~
 - *彩胜， 10.00 CNY
 - *宗孝, 11.11 CNY : 感谢vnote大佬
+- 智、勇、***, 10.00 CNY
