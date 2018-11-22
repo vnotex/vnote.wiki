@@ -115,3 +115,5 @@ Thank you so much for your donations!
 - *宗孝, 11.11 CNY : 感谢vnote大佬
 - 智、勇、***, 10.00 CNY
 - *飛, 9.90 CNY : 期待下版本支持图床
+- *粟, 30.00 CNY : vnote
+- *乐, 5.00 CNY
