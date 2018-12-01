@@ -117,3 +117,5 @@ Thank you so much for your donations!
 - *飛, 9.90 CNY : 期待下版本支持图床
 - *粟, 30.00 CNY : vnote
 - *乐, 5.00 CNY
+- Jia*** Gu, 10.00 USD : I'm not a crazy fan yet, but I do hope the vNote will be better and get the fund ASAP.
+- Iw***iah, 5.00 USD
