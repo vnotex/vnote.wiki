@@ -119,3 +119,6 @@ Thank you so much for your donations!
 - *乐, 5.00 CNY
 - Jia*** Gu, 10.00 USD : I'm not a crazy fan yet, but I do hope the vNote will be better and get the fund ASAP.
 - Iw***iah, 5.00 USD
+- *振, 30.00 CNY : vnote
+- *亮, 10.00 CNY : very good
+- *博文, 20.00 CNY : 感谢您的付出。
