@@ -122,3 +122,4 @@ Thank you so much for your donations!
 - *振, 30.00 CNY : vnote
 - *亮, 10.00 CNY : very good
 - *博文, 20.00 CNY : 感谢您的付出。
+- *逸, 50.00 CNY : 用过最好的笔记软件，感谢！请你喝咖啡
