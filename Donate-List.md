@@ -123,3 +123,14 @@ Thank you so much for your donations!
 - *亮, 10.00 CNY : very good
 - *博文, 20.00 CNY : 感谢您的付出。
 - *逸, 50.00 CNY : 用过最好的笔记软件，感谢！请你喝咖啡
+- *利明, 1.00 CNY
+- *振, 20.00 CNY : vnote
+- 走走道****, 10.00 CNY
+- 爱生活***, 2.00 CNY
+- *玖, 2.00 CNY
+- BenT***son, 10.00 CNY
+- 修*, 2.00 CNY
+- Ea**, 10.00 CNY
+- L, 10.00 CNY
+- emp**, 2.00 CNY
+- L*, 2.00 CNY
