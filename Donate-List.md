@@ -134,3 +134,5 @@ Thank you so much for your donations!
 - L, 10.00 CNY
 - emp**, 2.00 CNY
 - L*, 2.00 CNY
+- *风, 10.00 CNY : 很棒的软件
+- h*1, 9.99 CNY
