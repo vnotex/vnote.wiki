@@ -137,3 +137,4 @@ Thank you so much for your donations!
 - *风, 10.00 CNY : 很棒的软件
 - h*1, 9.99 CNY
 - C, 1.00 CNY
+- f*n, 5.00 CNY : 加油
