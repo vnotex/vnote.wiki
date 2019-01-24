@@ -138,3 +138,5 @@ Thank you so much for your donations!
 - h*1, 9.99 CNY
 - C, 1.00 CNY
 - f*n, 5.00 CNY : 加油
+- 川, 5.00 CNY
+- *浩郎, 5.00 CNY : 這個程序很棒，繼續加油
