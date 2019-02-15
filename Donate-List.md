@@ -142,3 +142,4 @@ Thank you so much for your donations!
 - *浩郎, 5.00 CNY : 這個程序很棒，繼續加油
 - Fa**f, 30.00 CNY : 过年了，给老大一个红包
 - Mich***ierro, 5.00 USD
+- *明, 26.80 CNY
