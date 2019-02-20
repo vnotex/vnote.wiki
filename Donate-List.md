@@ -143,3 +143,5 @@ Thank you so much for your donations!
 - Fa**f, 30.00 CNY : 过年了，给老大一个红包
 - Mich***ierro, 5.00 USD
 - *明, 26.80 CNY
+- *凡锦, 8.88 CNY : vnote
+- *成, 0.66 CNY : 加油,冲鸭!
