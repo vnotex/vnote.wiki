@@ -145,3 +145,7 @@ Thank you so much for your donations!
 - *明, 26.80 CNY
 - *凡锦, 8.88 CNY : vnote
 - *成, 0.66 CNY : 加油,冲鸭!
+- *欢, 5.00 CNY : 支持！希望以后能有标签和片段嵌套管理功能
+- *宇, 5.00 CNY
+- *剑, 100.00 CNY : 支持国产？很好的md软件？
+- t*x, 5.00 CNY
