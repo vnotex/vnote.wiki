@@ -150,3 +150,4 @@ Thank you so much for your donations!
 - *剑, 100.00 CNY : 支持国产？很好的md软件？
 - t*x, 5.00 CNY
 - *U, 8.80 CNY
+- *潇, 10.00 CNY
