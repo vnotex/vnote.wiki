@@ -151,3 +151,13 @@ Thank you so much for your donations!
 - t*x, 5.00 CNY
 - *U, 8.80 CNY
 - *潇, 10.00 CNY
+- *语, 8.88 CNY : 支持一下VNote开发
+- *文博, 30.00 CNY : vnote很好用！
+- *瑞阳, 23.33 CNY
+- *宗孝, 2.00 CNY
+- R**k, 2.00 CNY
+- C, 2.00 CNY
+- *冠臻, 5.00 CNY
+- Zzz**s...h...。, 2.00 CNY
+- 落, 10.00 CNY
+- LU, 10.00 CNY
