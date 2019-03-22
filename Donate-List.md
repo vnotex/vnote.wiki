@@ -163,3 +163,4 @@ Thank you so much for your donations!
 - LU, 10.00 CNY
 - *阳, 50.00 CNY : vnote is awesome!
 - hum***al, 2.00 CNY
+- Lay***r, 10.00 CNY
