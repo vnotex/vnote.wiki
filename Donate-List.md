@@ -165,3 +165,6 @@ Thank you so much for your donations!
 - hum***al, 2.00 CNY
 - Lay***r, 10.00 CNY
 - 空**境, 2.00 CNY
+- 文*, 2.00 CNY
+- *城, 10.00 CNY
+- *子, 50.00 CNY
