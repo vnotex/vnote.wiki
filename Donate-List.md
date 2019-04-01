@@ -168,3 +168,6 @@ Thank you so much for your donations!
 - 文*, 2.00 CNY
 - *城, 10.00 CNY
 - *子, 50.00 CNY
+- *行众, 5.00 CNY
+- *义政, 8.00 CNY : 刚开始用，感谢！
+- *庆峰, 10.00 CNY
