@@ -172,3 +172,5 @@ Thank you so much for your donations!
 - *义政, 8.00 CNY : 刚开始用，感谢！
 - *庆峰, 10.00 CNY
 - kl**u, 20.00 CNY : 感谢您的VNote
+- 秋*, 5.00 CNY
+- *宗孝, 5.00 CNY
