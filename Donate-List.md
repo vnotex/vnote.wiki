@@ -175,3 +175,7 @@ Thank you so much for your donations!
 - 秋*, 5.00 CNY
 - *宗孝, 5.00 CNY
 - *蟆, 20.00 CNY : vnote很棒。多谢贡献
+- f*d, 5.00 CNY : 非常棒的笔记管理软件
+- n*n, 50.00 CNY
+- *鹏, 5.00 CNY
+- *晓东, 50.00 CNY : vnote很好用
