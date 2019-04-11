@@ -180,3 +180,4 @@ Thank you so much for your donations!
 - *鹏, 5.00 CNY
 - *晓东, 50.00 CNY : vnote很好用
 - Yi*** Lou, 20.00 USD : 终于有个能满足需求的了，支持！
+- *光, 5.00 CNY : 坚持下去哦，支持你
