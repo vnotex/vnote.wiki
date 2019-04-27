@@ -182,3 +182,4 @@ Thank you so much for your donations!
 - Yi*** Lou, 20.00 USD : 终于有个能满足需求的了，支持！
 - *光, 5.00 CNY : 坚持下去哦，支持你
 - *又, 6.66 CNY : VNote非常棒感谢加油
+- *中璞, 6.60 CNY : 我是笨笨猪，谢谢帮助！
