@@ -184,3 +184,4 @@ Thank you so much for your donations!
 - *又, 6.66 CNY : VNote非常棒感谢加油
 - *中璞, 6.60 CNY : 我是笨笨猪，谢谢帮助！
 - *永航, 50.00 CNY
+- R*u, 20.00 CNY
