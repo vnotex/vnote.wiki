@@ -185,3 +185,4 @@ Thank you so much for your donations!
 - *中璞, 6.60 CNY : 我是笨笨猪，谢谢帮助！
 - *永航, 50.00 CNY
 - R*u, 20.00 CNY
+- *寻, 5.00 CNY
