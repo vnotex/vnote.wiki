@@ -187,3 +187,4 @@ Thank you so much for your donations!
 - R*u, 20.00 CNY
 - *寻, 5.00 CNY
 - *彬, 10.00 CNY : Vnote好用，感谢
+- *毛, 6.00 CNY : 感谢！望 增加 "."
