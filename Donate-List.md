@@ -189,3 +189,5 @@ Thank you so much for your donations!
 - *彬, 10.00 CNY : Vnote好用，感谢
 - *毛, 6.00 CNY : 感谢！望 增加 "."
 - 🐱*i, 25.00 CNY : 助我完成毕设，感谢✔️
+- *乡味, 5.00 CNY
+- 叶, 10.00 CNY : 感谢大佬的vNote，钱不多，希望别介意
