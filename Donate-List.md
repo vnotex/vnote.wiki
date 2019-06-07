@@ -200,3 +200,4 @@ Thank you so much for your donations!
 1. *晨, 20.00 CNY : 作者加鸡腿^O^静候Android版~~
 1. *强, 20.00 CNY : 感謝您的辛勤勞動與開源精神~~~
 1. *兴志, 10.00 CNY
+1. *江, 10.00 CNY : VNote超好用。加油！
