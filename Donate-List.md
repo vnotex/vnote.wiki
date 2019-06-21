@@ -205,3 +205,4 @@ Thank you so much for your donations!
 1. *景伦, 1.00 CNY : 支持下vnote，希望皮肤能多些
 1. Riabt***gor, 10.00 GBP : I love VNote :)
 1. i*a, 3.00 CNY : vnote
+1. *蔚, 100.00 CNY : 真的很好用！赞赞赞！
