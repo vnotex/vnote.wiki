@@ -206,3 +206,15 @@ Thank you so much for your donations!
 1. Riabt***gor, 10.00 GBP : I love VNote :)
 1. i*a, 3.00 CNY : vnote
 1. *蔚, 100.00 CNY : 真的很好用！赞赞赞！
+1. n*n, 10.00 CNY
+1. 🌧️, 10.00 CNY
+1. 徐*, 10.00 CNY
+1. 飞.***, 5.00 CNY
+1. 陈*, 2.00 CNY
+1. Story***, 1.00 CNY
+1. 刘*, 10.00 CNY
+1. 嘟*, 2.00 CNY
+1. 侯*, 5.00 CNY
+1. 细雨**, 5.00 CNY
+1. ath**, 1.00 CNY
+1. xay*, 2.00 CNY
