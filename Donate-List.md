@@ -223,3 +223,4 @@ Thank you so much for your donations!
 1. *潴, 1.00 CNY : vnote做的特别好
 1. Ph***ix, 10.00 CNY
 1. *鹏, 5.00 CNY : 牛逼，太厉害了
+1. *竹, 20.00 CNY : 软件很棒，感谢！
