@@ -225,3 +225,5 @@ Thank you so much for your donations!
 1. *鹏, 5.00 CNY : 牛逼，太厉害了
 1. *竹, 20.00 CNY : 软件很棒，感谢！
 1. Ave***hang, 5.00 CNY
+1. *亮, 50.00 CNY
+1. *军辉, 5.00 CNY : 用着太顺手，不捐点感觉对不起自己良心
