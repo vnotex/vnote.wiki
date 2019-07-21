@@ -227,3 +227,4 @@ Thank you so much for your donations!
 1. Ave***hang, 5.00 CNY
 1. *亮, 50.00 CNY
 1. *军辉, 5.00 CNY : 用着太顺手，不捐点感觉对不起自己良心
+1. *吕忠, 2.00 CNY : 先给大佬买瓶水，下次买辣条
