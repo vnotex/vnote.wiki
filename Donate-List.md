@@ -232,3 +232,4 @@ Thank you so much for your donations!
 1. Z*O, 2.00 CNY
 1. *光, 100.00 CNY : 期待你VNoteX和手机端
 1. L*g, 20.00 CNY : 很棒的软件，继续加油
+1. *树, 20.00 CNY : vnote真的很好用！不知道会不会出个Android版
