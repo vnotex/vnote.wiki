@@ -234,3 +234,5 @@ Thank you so much for your donations!
 1. L*g, 20.00 CNY : 很棒的软件，继续加油
 1. *树, 20.00 CNY : vnote真的很好用！不知道会不会出个Android版
 1. *跃, 10.00 CNY : 必须支持
+1. *欣源, 10.00 CNY : Thanks a lot!
+1. *忠邵, 1.00 CNY
