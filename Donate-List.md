@@ -237,3 +237,4 @@ Thank you so much for your donations!
 1. *欣源, 10.00 CNY : Thanks a lot!
 1. *忠邵, 1.00 CNY
 1. s*g, 10.00 CNY : 感谢开发此工具
+1. 紫**, 2.00 CNY
