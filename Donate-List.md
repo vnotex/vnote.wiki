@@ -238,3 +238,5 @@ Thank you so much for your donations!
 1. *忠邵, 1.00 CNY
 1. s*g, 10.00 CNY : 感谢开发此工具
 1. 紫**, 2.00 CNY
+1. *布, 10.00 CNY : 小小的支持一下。加油
+1. melon***, 2.00 CNY
