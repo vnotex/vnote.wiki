@@ -240,3 +240,4 @@ Thank you so much for your donations!
 1. 紫**, 2.00 CNY
 1. *布, 10.00 CNY : 小小的支持一下。加油
 1. melon***, 2.00 CNY
+1. 河*, 10.00 CNY : 加油~非常喜欢vnote！
