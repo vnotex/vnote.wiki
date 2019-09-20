@@ -243,3 +243,5 @@ Thank you so much for your donations!
 1. 河*, 10.00 CNY : 加油~非常喜欢vnote！
 1. *杰, 5.00 CNY
 1. *帆, 10.00 CNY : vnote donate
+1. *z, 5.00 CNY
+1. W*e, 10.00 CNY : 感谢你的vnote！
