@@ -245,3 +245,6 @@ Thank you so much for your donations!
 1. *帆, 10.00 CNY : vnote donate
 1. *z, 5.00 CNY
 1. W*e, 10.00 CNY : 感谢你的vnote！
+1. *振华, 20.00 CNY : Vnote真是程序员的福音，顶一下
+1. *剑, 50.00 CNY : 非常棒，如果笔记本列表能排序就更棒了
+1. *站, 10.00 CNY : Vnote尝鲜。感谢大佬
