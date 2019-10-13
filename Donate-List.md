@@ -248,3 +248,4 @@ Thank you so much for your donations!
 1. *振华, 20.00 CNY : Vnote真是程序员的福音，顶一下
 1. *剑, 50.00 CNY : 非常棒，如果笔记本列表能排序就更棒了
 1. *站, 10.00 CNY : Vnote尝鲜。感谢大佬
+1. *声, 36.00 CNY : 非常棒的软件:thumbsup:
