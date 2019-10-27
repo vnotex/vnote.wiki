@@ -249,3 +249,5 @@ Thank you so much for your donations!
 1. *剑, 50.00 CNY : 非常棒，如果笔记本列表能排序就更棒了
 1. *站, 10.00 CNY : Vnote尝鲜。感谢大佬
 1. *声, 36.00 CNY : 非常棒的软件:thumbsup:
+1. *军, 6.00 CNY : 感谢提供的vnote
+1. l*n, 10.00 CNY
