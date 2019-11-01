@@ -251,3 +251,4 @@ Thank you so much for your donations!
 1. *声, 36.00 CNY : 非常棒的软件:thumbsup:
 1. *军, 6.00 CNY : 感谢提供的vnote
 1. l*n, 10.00 CNY
+1. *遥, 66.66 CNY : 快出vnotex~
