@@ -252,3 +252,4 @@ Thank you so much for your donations!
 1. *军, 6.00 CNY : 感谢提供的vnote
 1. l*n, 10.00 CNY
 1. *遥, 66.66 CNY : 快出vnotex~
+1. r*y, 99.99 CNY : 加油！希望持续更新！
