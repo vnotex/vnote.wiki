@@ -257,3 +257,10 @@ Thank you so much for your donations!
 1. *铭炜, 20.00 CNY
 1. *亚彬, 20.00 CNY : 给大佬递茶
 1. *威, 9.9 CNY : 加油(?.?_.?)?
+1. cl**n, 2.00 CNY
+1. *超, 5.00 CNY
+1. *苏, 2.00 CNY
+1. Y*n, 5.00 CNY
+1. 星**明, 10.00 CNY
+1. Z*O, 2.00 CNY
+1. Sc***t, 2.00 CNY
