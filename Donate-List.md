@@ -253,3 +253,7 @@ Thank you so much for your donations!
 1. l*n, 10.00 CNY
 1. *遥, 66.66 CNY : 快出vnotex~
 1. r*y, 99.99 CNY : 加油！希望持续更新！
+1. *少波, 10.00 CNY
+1. *铭炜, 20.00 CNY
+1. *亚彬, 20.00 CNY : 给大佬递茶
+1. *威, 9.9 CNY : 加油(?.?_.?)?
