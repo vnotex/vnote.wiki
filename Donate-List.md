@@ -264,3 +264,9 @@ Thank you so much for your donations!
 1. 星**明, 10.00 CNY
 1. Z*O, 2.00 CNY
 1. Sc***t, 2.00 CNY
+1. *越, 5.00 CNY
+1. *峰, 50.00 CNY : 能添加pandoc语法支持
+1. *涛, 10.00 CNY : 定期请老大喝阔乐
+1. *鑫, 100.00 CNY : 感谢开发了这么好用的笔记软件？
+1. *飞铃, 5.00 CNY : 学生祝vnote越来越好！
+1. *安迪, 40.00 CNY
