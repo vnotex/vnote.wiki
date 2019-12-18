@@ -271,3 +271,4 @@ Thank you so much for your donations!
 1. *飞铃, 5.00 CNY : 学生祝vnote越来越好！
 1. *安迪, 40.00 CNY
 1. H*o, 1.00 CNY : 我比较穷，表示感谢。
+1. *鸟, 5.00 CNY
