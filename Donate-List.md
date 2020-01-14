@@ -276,3 +276,4 @@ Thank you so much for your donations!
 1. 暨大***旋, 2.00 CNY
 1. *:cloud:, 10.00 CNY
 1. S*r, 3.00 CNY : 永远支持vnote
+1. Q*g, 10.00 CNY
