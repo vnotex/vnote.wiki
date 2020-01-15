@@ -277,3 +277,5 @@ Thank you so much for your donations!
 1. *:cloud:, 10.00 CNY
 1. S*r, 3.00 CNY : 永远支持vnote
 1. Q*g, 10.00 CNY
+1. *光, 30.00 CNY : vnote跟您都很棒~
+1. *爸, 10.00 CNY
