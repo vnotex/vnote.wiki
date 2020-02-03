@@ -279,3 +279,7 @@ Thank you so much for your donations!
 1. Q*g, 10.00 CNY
 1. *光, 30.00 CNY : vnote跟您都很棒~
 1. *爸, 10.00 CNY
+1. *清, 10.00 CNY
+1. *令军, 20.00 CNY : 给大佬加油，电脑端最佳md编辑器！
+1. *恺, 6.60 CNY
+1. al***e, 3.00 CNY
