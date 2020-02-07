@@ -283,3 +283,4 @@ Thank you so much for your donations!
 1. *令军, 20.00 CNY : 给大佬加油，电脑端最佳md编辑器！
 1. *恺, 6.60 CNY
 1. al***e, 3.00 CNY
+1. Macro He***ann, 10.00 EUR : Thank you very much for VNote. I use it for a long time and recommend it to every developer I met :)
