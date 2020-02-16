@@ -284,3 +284,5 @@ Thank you so much for your donations!
 1. *恺, 6.60 CNY
 1. al***e, 3.00 CNY
 1. Macro He***ann, 10.00 EUR : Thank you very much for VNote. I use it for a long time and recommend it to every developer I met :)
+1. y*l, 10.00 CNY
+1. *勋, 9.99 CNY : 全客户端支持，很棒。
