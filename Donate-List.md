@@ -287,3 +287,8 @@ Thank you so much for your donations!
 1. y*l, 10.00 CNY
 1. *勋, 9.99 CNY : 全客户端支持，很棒。
 1. *勇, 50.00 CNY : vnote非常好用
+1. *跑, 10.00 CNY
+1. *桂才, 5.00 CNY : 很赞的工具，感谢大佬
+1. *斌睿, 20.00 CNY : vnote很棒，微薄回馈
+1. *李靖, 18.88 CNY
+1. *霖, 5.00 CNY
