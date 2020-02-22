@@ -292,3 +292,4 @@ Thank you so much for your donations!
 1. *斌睿, 20.00 CNY : vnote很棒，微薄回馈
 1. *李靖, 18.88 CNY
 1. *霖, 5.00 CNY
+1. a*r, 100.00 CNY
