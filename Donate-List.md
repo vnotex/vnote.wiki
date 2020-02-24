@@ -293,3 +293,4 @@ Thank you so much for your donations!
 1. *李靖, 18.88 CNY
 1. *霖, 5.00 CNY
 1. a*r, 100.00 CNY
+1. *红斌, 30.00 CNY : 感谢
