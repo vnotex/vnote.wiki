@@ -296,3 +296,5 @@ Thank you so much for your donations!
 1. *红斌, 30.00 CNY : 感谢
 1. 王*林, 5.00 CNY
 1. **, 10.00 CNY : 请匿名 谢谢
+1. 我*己, 50.00 CNY : 请您喝杯咖啡
+1. ., 10.00 CNY
