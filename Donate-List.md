@@ -299,3 +299,4 @@ Thank you so much for your donations!
 1. 我*己, 50.00 CNY : 请您喝杯咖啡
 1. ., 10.00 CNY
 1. *麦, 5.00 CNY : VNote非常棒！- 麦麦
+1. Lu***g, 5.00 CNY
