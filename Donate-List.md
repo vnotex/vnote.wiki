@@ -302,3 +302,4 @@ Thank you so much for your donations!
 1. Lu***g, 5.00 CNY
 1. *默, 16.66 CNY : 导入导出方便，加油！
 1. *上源, 1.68 CNY
+1. *进, 50.00 CNY
