@@ -305,3 +305,4 @@ Thank you so much for your donations!
 1. *进, 50.00 CNY
 1. *福贵, 10.00 CNY : 膜拜大佬，鼎立支持
 1. *亮, 10.00 CNY : 钱不多，加油？
+1. B*n, 100 CNY : 感谢VNote，请喝咖啡
