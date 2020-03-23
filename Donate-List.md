@@ -308,3 +308,4 @@ Thank you so much for your donations!
 1. B*n, 100 CNY : 感谢VNote，请喝咖啡
 1. 韩*], 2.33 CNY
 1. i*o, 20.00 CNY : 感谢开发VNote
+1. *玉林, 20.00 CNY
