@@ -309,3 +309,5 @@ Thank you so much for your donations!
 1. 韩*], 2.33 CNY
 1. i*o, 20.00 CNY : 感谢开发VNote
 1. *玉林, 20.00 CNY
+1. *政, 1.00 CNY
+1. *勇, 8.88 CNY : 很好的东西，加油
