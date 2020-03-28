@@ -311,3 +311,5 @@ Thank you so much for your donations!
 1. *玉林, 20.00 CNY
 1. *政, 1.00 CNY
 1. *勇, 8.88 CNY : 很好的东西，加油
+1. 王*量, 2.00 CNY
+1. B*E, 20.00 CNY
