@@ -313,3 +313,5 @@ Thank you so much for your donations!
 1. *勇, 8.88 CNY : 很好的东西，加油
 1. 王*量, 2.00 CNY
 1. B*E, 20.00 CNY
+1. *鹏, 10.00 CNY
+1. *鹏, 66.00 CNY
