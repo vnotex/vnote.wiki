@@ -316,3 +316,4 @@ Thank you so much for your donations!
 1. *鹏, 10.00 CNY
 1. *鹏, 66.00 CNY
 1. n*l, 10.00 CNY : 开源万岁！
+1. t*y, 10.00 CNY : thanks for vnote
