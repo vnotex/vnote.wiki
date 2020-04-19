@@ -318,3 +318,4 @@ Thank you so much for your donations!
 1. n*l, 10.00 CNY : 开源万岁！
 1. t*y, 10.00 CNY : thanks for vnote
 1. 光*n, 10.00 CNY
+1. *辉, 100.00 CNY : 好软件，支持你！
