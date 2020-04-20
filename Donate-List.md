@@ -321,3 +321,4 @@ Thank you so much for your donations!
 1. *辉, 100.00 CNY : 好软件，支持你！
 1. **孝, 10.00 CNY
 1. *煊, 20.00 CNY
+1. *夜, 10.00 CNY : 加油vnote
