@@ -322,3 +322,4 @@ Thank you so much for your donations!
 1. **孝, 10.00 CNY
 1. *煊, 20.00 CNY
 1. *夜, 10.00 CNY : 加油vnote
+1. *迪, 20.00 CNY : 好用！
