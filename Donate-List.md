@@ -325,3 +325,6 @@ Thank you so much for your donations!
 1. *迪, 20.00 CNY : 好用！
 1. 王*斌, 20.00 CNY
 1. *豹, 10.00 CNY : Vnote不错，大佬666
+1. *z, 30.00 CNY : 加油！很棒的软件
+1. **飞, 10.00 CNY : 加油，作者这个vnote太香了，太顺...
+1. **达, 12.00 CNY : Damon捐赠Vnote
