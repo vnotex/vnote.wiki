@@ -329,3 +329,4 @@ Thank you so much for your donations!
 1. **飞, 10.00 CNY : 加油，作者这个vnote太香了，太顺...
 1. **达, 12.00 CNY : Damon捐赠Vnote
 1. t*r, 50.00 CNY : 用了一年了很好用
+1. i***le, 8.88 CNY : 一点小鼓励
