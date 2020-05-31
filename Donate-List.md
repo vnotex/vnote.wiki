@@ -332,3 +332,5 @@ Thank you so much for your donations!
 1. i***le, 8.88 CNY : 一点小鼓励
 1. N*g, 10.00 CNY : Vnote非常好用，感谢！
 1. **国, 2.00 CNY
+1. K*n, 18.88 CNY
+1. *盒, 13.00 CNY : Vnote牛
