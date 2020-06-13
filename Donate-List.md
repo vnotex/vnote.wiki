@@ -336,3 +336,5 @@ Thank you so much for your donations!
 1. *盒, 13.00 CNY : Vnote牛
 1. *明, 0.01 CNY
 1. *森, 50.00 CNY : 希望VNote更加健康持续成长
+1. H*g, 2.00 CNY
+1. s*n, 50.00 CNY : 表白vnote
