@@ -339,3 +339,4 @@ Thank you so much for your donations!
 1. H*g, 2.00 CNY
 1. s*n, 50.00 CNY : 表白vnote
 1. *謝, 5.00 CNY
+1. N*a, 10.00 CNY : 感觉不错！希望保持！
