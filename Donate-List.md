@@ -345,3 +345,4 @@ Thank you so much for your donations!
 1. *为, 10.00 CNY : 好的笔记工具带来安全感，谢谢VNote
 1. **明, 10.00 CNY : 好用，感谢！
 1. *雨, 1.00 CNY : 穷学僧一枚，人生第一次捐赠，还没用vnote，但是感觉会很棒，加油！奥利给！
+1. 惜月***, 2.88 CNY
