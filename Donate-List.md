@@ -350,3 +350,4 @@ Thank you so much for your donations!
 1. *铨, 10.00 CNY
 1. *荣, 10.00 CNY : Thanks for Vnote!
 1. H*n, 20.00 CNY
+1. *穆, 8.00 CNY : 所有零钱谢谢vnote
