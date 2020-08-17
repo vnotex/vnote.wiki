@@ -355,3 +355,4 @@ Thank you so much for your donations!
 1. *安, 20.00 CNY : 超链接锚点 上下插入新行 大纲折叠展开
 1. z*Z, 6.66 CNY
 1. *泽, 5.50 CNY : Thanks for yourVNote
+1. *峰, 2.00 CNY : vnote安卓版进展如何
