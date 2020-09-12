@@ -356,3 +356,6 @@ Thank you so much for your donations!
 1. z*Z, 6.66 CNY
 1. *泽, 5.50 CNY : Thanks for yourVNote
 1. *峰, 2.00 CNY : vnote安卓版进展如何
+1. *东, 5.00 CNY
+1. J*r, 0.10 CNY
+1. 肉*d, 6.66 CNY
