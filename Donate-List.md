@@ -359,3 +359,5 @@ Thank you so much for your donations!
 1. *东, 5.00 CNY
 1. J*r, 0.10 CNY
 1. 肉*d, 6.66 CNY
+1. **成, 5.00 CNY : 感谢vnote，笔记很安全，很放心！
+1. **迪, 50.00 CNY
