@@ -364,3 +364,7 @@ Thank you so much for your donations!
 1. *师, 10.00 CNY : 感谢vnote
 1. *简, 20.00 CNY : VNote很棒！
 1. 风***你, 2.00 CNY
+1. 东*m, 5.00 CNY : 用过最好的日记软件
+1. *路, 20.00 CNY : vnote捐赠
+1. *林清, 50.00 CNY : 感谢vnote的坚持，真的好用
+1. *钰潇, 30.00 CNY : 完美解决了我对MD的所有需求，加油！
