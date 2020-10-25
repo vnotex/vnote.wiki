@@ -370,3 +370,5 @@ Thank you so much for your donations!
 1. *钰潇, 30.00 CNY : 完美解决了我对MD的所有需求，加油！
 1. **辉, 8.88 CNY : 超级棒
 1. *恒, 6.66 CNY : 确实更懂程序员:thumbsup:
+1. *然, 10.00 CNY
+1. *、, 5.00 CNY : 加油
