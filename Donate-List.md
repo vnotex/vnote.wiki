@@ -372,3 +372,4 @@ Thank you so much for your donations!
 1. *恒, 6.66 CNY : 确实更懂程序员:thumbsup:
 1. *然, 10.00 CNY
 1. *、, 5.00 CNY : 加油
+1. *进, 50.00 CNY : 日复一日，年复一年！楼主持续投入改善vnotex，不断带给我们惊喜，受累辛苦了！
