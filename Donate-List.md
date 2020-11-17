@@ -376,3 +376,4 @@ Thank you so much for your donations!
 1. N*n, 100.00 CNY : 求大大快点发布英文单词拼写检查的功能，我平时科研笔记在VNote都用英文整理的。
 1. *炮, 50.00 CNY : 群主辛苦了，请你喝杯
 1. Al***t Fung, 14.60 USD
+1. s*w, 20.00 CNY
