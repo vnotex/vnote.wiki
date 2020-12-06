@@ -379,3 +379,4 @@ Thank you so much for your donations!
 1. s*w, 20.00 CNY
 1. U*g, 100.00 CNY : 狗管理敬上
 1. f***s, 6.66 CNY
+1. j*1, 10.00 CNY : vnote
