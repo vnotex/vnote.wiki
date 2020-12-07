@@ -380,3 +380,7 @@ Thank you so much for your donations!
 1. U*g, 100.00 CNY : 狗管理敬上
 1. f***s, 6.66 CNY
 1. j*1, 10.00 CNY : vnote
+1. 王*, 666.00 CNY : 一个养鸭子的朋友
+1. *特, 10.00 CNY : 希望增加全屏编辑模式
+1. **雨, 10.00 CNY
+1. **姿, 50.00 CNY : 好软件，要支持，良性循环。
