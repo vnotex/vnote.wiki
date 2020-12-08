@@ -384,3 +384,4 @@ Thank you so much for your donations!
 1. *特, 10.00 CNY : 希望增加全屏编辑模式
 1. **雨, 10.00 CNY
 1. **姿, 50.00 CNY : 好软件，要支持，良性循环。
+1. *宗孝, 6.66 CNY
