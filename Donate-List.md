@@ -385,3 +385,5 @@ Thank you so much for your donations!
 1. **雨, 10.00 CNY
 1. **姿, 50.00 CNY : 好软件，要支持，良性循环。
 1. *宗孝, 6.66 CNY
+1. *Q, 5.00 CNY
+1. *鸿, 20.00 CNY : 用了一年多了，感谢
