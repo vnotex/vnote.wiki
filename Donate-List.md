@@ -387,3 +387,4 @@ Thank you so much for your donations!
 1. *宗孝, 6.66 CNY
 1. *Q, 5.00 CNY
 1. *鸿, 20.00 CNY : 用了一年多了，感谢
+1. D*3, 期待vnote更多特性
