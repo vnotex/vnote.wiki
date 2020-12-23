@@ -388,3 +388,5 @@ Thank you so much for your donations!
 1. *Q, 5.00 CNY
 1. *鸿, 20.00 CNY : 用了一年多了，感谢
 1. D*3, 期待vnote更多特性
+1. *飞, 100.00 CNY
+1. **然, 50.00 CNY : 群主大大，永远滴神
