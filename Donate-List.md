@@ -407,3 +407,5 @@ Thank you so much for your donations!
 1. *跃, 10.00 CNY
 1. Kun***urnani, 10.00 USD
 1. *祥, 15.00 CNY
+1. *饭, 50.00 CNY : vimmer支持一下！
+1. L*s, 50.00 CNY : vnote做得很不错，赞
