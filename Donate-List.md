@@ -410,3 +410,4 @@ Thank you so much for your donations!
 1. *饭, 50.00 CNY : vimmer支持一下！
 1. L*s, 50.00 CNY : vnote做得很不错，赞
 1. S*t, 10.24 CNY : 等升职加薪了发发红包
+1. *军, 10.00 CNY : good job
