@@ -413,3 +413,5 @@ Thank you so much for your donations!
 1. *军, 10.00 CNY : good job
 1. **刚, 20.00 CNY
 1. *喵, 50.00 CNY : Vnote不错，加油！
+1. **辉, 20.00 CNY : 感谢，期待付费版能与Evernote同步
+1. **敏, 10.00 CNY
