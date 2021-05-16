@@ -416,3 +416,5 @@ Thank you so much for your donations!
 1. **辉, 20.00 CNY : 感谢，期待付费版能与Evernote同步
 1. **敏, 10.00 CNY
 1. n*n, 256.00 CNY
+1. D*R, 9.90 CNY
+1. *芯, 50.00 CNY : 谢谢码主
