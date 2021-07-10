@@ -422,3 +422,4 @@ Thank you so much for your donations!
 1. *祥, 50.00 CNY
 1. *雄, 3.00 CNY : 支持:smile:
 1. **山, 100.00 CNY : 聊表心意，加油VNotex！
+1. G*D, 1.00 CNY
