@@ -426,3 +426,4 @@ Thank you so much for your donations!
 1. *炮, 200.00 CNY : 辛苦了，喝杯java
 1. Z*z, 20.00 CNY : 开源不易，加油
 1. c*a, 100.00 CNY
+1. h*h, 10.00 CNY : vnote，对我帮助很大
