@@ -428,3 +428,4 @@ Thank you so much for your donations!
 1. c*a, 100.00 CNY
 1. h*h, 10.00 CNY : vnote，对我帮助很大
 1. *风, 10.00 CNY : 好用的软件，加油
+1. c*l, 5.00 CNY : 努力
