@@ -439,3 +439,4 @@ Thank you so much for your donations!
 1. **明, 25.00 CNY : 优秀软件，期待安卓版本
 1. **豪, 10.00 CNY
 1. **瑞, 15.00 CNY
+1. **波, 20.00 CNY
