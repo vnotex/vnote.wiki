@@ -448,3 +448,4 @@ Thank you so much for your donations!
 1. h*h, 20.00 CNY : 感谢vnote，帮助很大
 1. *恒, 10.00 CNY : 支持下vnote
 1. **宇, 10.00 CNY
+1. ^*^, 10.00 CNY : vnote很好用
