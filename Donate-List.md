@@ -450,3 +450,4 @@ Thank you so much for your donations!
 1. **宇, 10.00 CNY
 1. ^*^, 10.00 CNY : vnote很好用
 1. l*a, 30.00 CNY
+1. *史, 20.00 CNY : 祝vnote越来越好
