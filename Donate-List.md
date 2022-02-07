@@ -454,3 +454,5 @@ Thank you so much for your donations!
 1. *神, 1.00 CNY
 1. *博, 18.00 CNY : VNote，爱了！
 1. **宇, 10.00 CNY
+1. **疆, 100.00 CNY : 感谢开源vnote
+1. **源, 1.00 CNY
