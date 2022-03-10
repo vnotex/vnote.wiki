@@ -459,3 +459,4 @@ Thank you so much for your donations!
 1. s*n, 50.00 CNY
 1. d*s, 20.00 CNY
 1. *查, 5.00 CNY : 谢谢你让我快乐Linux
+1. *尚, 20.00 CNY : 非常感谢！
