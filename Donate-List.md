@@ -461,4 +461,8 @@ Thank you so much for your donations!
 1. *查, 5.00 CNY : 谢谢你让我快乐Linux
 1. *尚, 20.00 CNY : 非常感谢！
 1. *C, 34.78 CNY : 助群主赞助破10000CNY
-1. P*o, vnote捐款，希望更好
+1. P*o, 20.00 CNY : vnote捐款，希望更好
+1. **豪, 10.00 CNY : 非常好用
+1. *腾, 5.00 CNY
+1. **生, 2.00 CNY
+1. **文, 5.00 CNY
