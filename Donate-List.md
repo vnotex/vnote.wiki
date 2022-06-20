@@ -469,3 +469,6 @@ Thank you so much for your donations!
 1. R*i, 20.00 CNY : vnote很棒 继续继续加
 1. *:rabbit:, 10.00 CNY
 1. J*u, 100.00 CNY : 支持下vnote,加油!
+1. **豪, 20.00 CNY
+1. **晟, 128.00 CNY :凑个整:sweat:希望VNote越来越好:thumbsup:
+1. **帅, 10.00 CNY
