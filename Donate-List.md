@@ -472,3 +472,5 @@ Thank you so much for your donations!
 1. **豪, 20.00 CNY
 1. **晟, 128.00 CNY :凑个整:sweat:希望VNote越来越好:thumbsup:
 1. **帅, 10.00 CNY
+1. *秋, 10.00 CNY
+1. *进, 50.00 CNY
