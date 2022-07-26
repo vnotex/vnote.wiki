@@ -474,3 +474,5 @@ Thank you so much for your donations!
 1. **帅, 10.00 CNY
 1. *秋, 10.00 CNY
 1. *进, 50.00 CNY
+1. *辉, 50.00 CNY
+1. *德, 1.00 CNY
