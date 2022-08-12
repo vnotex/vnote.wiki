@@ -477,3 +477,5 @@ Thank you so much for your donations!
 1. *辉, 50.00 CNY
 1. *德, 1.00 CNY
 1. *、, 5.00 CNY : 唯爱vnote
+1. **勉, 20.00 CNY
+1. **贤, 0.50 CNY
