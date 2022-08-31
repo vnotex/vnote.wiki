@@ -479,3 +479,5 @@ Thank you so much for your donations!
 1. *、, 5.00 CNY : 唯爱vnote
 1. **勉, 20.00 CNY
 1. **贤, 0.50 CNY
+1. *水, 10.00 CNY :thx for vnote
+1. E*o, 5.00 CNY
