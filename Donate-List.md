@@ -482,3 +482,4 @@ Thank you so much for your donations!
 1. *水, 10.00 CNY : thx for vnote
 1. E*o, 5.00 CNY
 1. Y*D, 100.00 CNY : vnote支持
+1. **冬, 18.00 CNY : 支持vnote
