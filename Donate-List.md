@@ -484,3 +484,4 @@ Thank you so much for your donations!
 1. Y*D, 100.00 CNY : vnote支持
 1. **冬, 18.00 CNY : 支持vnote
 1. *辉, 20.00 CNY : 感谢添加快捷键
+1. **勋, 50.00 CNY
