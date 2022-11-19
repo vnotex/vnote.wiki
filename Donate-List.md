@@ -485,3 +485,7 @@ Thank you so much for your donations!
 1. **冬, 18.00 CNY : 支持vnote
 1. *辉, 20.00 CNY : 感谢添加快捷键
 1. **勋, 50.00 CNY
+1. T*a, 50.00 CNY : 感谢vnote，感谢有你
+1. 未, 100.00 CNY : 第二次donate了，VNote真心好用，感谢作者大大！
+1. **贤, 1.00 CNY
+1. **炜, 11.11 CNY
