@@ -489,3 +489,4 @@ Thank you so much for your donations!
 1. 未, 100.00 CNY : 第二次donate了，VNote真心好用，感谢作者大大！
 1. **贤, 1.00 CNY
 1. **炜, 11.11 CNY
+1. *康, 15.00 CNY : vnote
