@@ -490,3 +490,4 @@ Thank you so much for your donations!
 1. **贤, 1.00 CNY
 1. **炜, 11.11 CNY
 1. *康, 15.00 CNY : vnote
+1. *辉, 50.00 CNY : vnote极棒，群聊用@好
