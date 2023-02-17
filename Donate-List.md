@@ -493,3 +493,6 @@ Thank you so much for your donations!
 1. *辉, 50.00 CNY : vnote极棒，群聊用@好
 1. **员, 9.00 CNY
 1. **生, 2.00 CNY
+1. *生, 10.00 CNY
+1. F*y, 5.00 CNY : 谢谢你的vnote，加油
+1. T*a, 10.00 CNY : for bugs #2275 #2336 (not solved yet)
