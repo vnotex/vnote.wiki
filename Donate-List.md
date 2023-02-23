@@ -496,3 +496,5 @@ Thank you so much for your donations!
 1. *生, 10.00 CNY
 1. F*y, 5.00 CNY : 谢谢你的vnote，加油
 1. T*a, 10.00 CNY : for bugs #2275 #2336 (not solved yet)
+1. A*n, 18.88 CNY : 作为大学生支持下:)
+1. *俐, 25.00 CNY : 希望VNote越来越好!
