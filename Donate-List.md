@@ -501,3 +501,5 @@ Thank you so much for your donations!
 1. *庞, 10.00 CNY : vnote做得不错，支持
 1. l*a, 66.00 CNY : 我爱vnote 大佬牛逼
 1. *衣, 20.00 CNY : VNote
+1. *浩, 25.00 CNY : 请大佬喝杯茶，希望VNote持续更新！
+1. *鹏, 5.00 CNY
