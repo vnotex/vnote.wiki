@@ -503,3 +503,4 @@ Thank you so much for your donations!
 1. *衣, 20.00 CNY : VNote
 1. *浩, 25.00 CNY : 请大佬喝杯茶，希望VNote持续更新！
 1. *鹏, 5.00 CNY
+1. *龙, 5.00 CNY : 支持一下，用起来比较卡希望优化下
