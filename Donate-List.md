@@ -520,3 +520,5 @@ Thank you so much for your donations!
 1. *艳, 12.50 CNY
 1. *艳, 2.00 CNY
 1. *秋, 7.00 CNY
+1. *懒, 10.00 CNY : 我很穷，但想想还是要给的
+1. *懒, 10.00 CNY : 软件确实不错，一分钱也是爱啊，莫嫌弃
