@@ -523,3 +523,4 @@ Thank you so much for your donations!
 1. *懒, 10.00 CNY : 我很穷，但想想还是要给的
 1. *懒, 10.00 CNY : 软件确实不错，一分钱也是爱啊，莫嫌弃
 1. *浩, 50.00 CNY : 很喜欢vnote的功能，谢谢&加油 :) !
+1. q*n, 30.00 CNY : vnote 用户
