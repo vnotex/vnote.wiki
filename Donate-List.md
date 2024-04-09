@@ -525,3 +525,5 @@ Thank you so much for your donations!
 1. *浩, 50.00 CNY : 很喜欢vnote的功能，谢谢&加油 :) !
 1. q*n, 30.00 CNY : vnote 用户
 1. A*s, 10.00 CNY : 开源不易，支持一下vnote
+1. *辉, 15.00 CNY : 群聊用@好，期待新版本
+1. R*I, 20.00 CNY : vnote不错 希望能持续更新维护
