@@ -527,3 +527,5 @@ Thank you so much for your donations!
 1. A*s, 10.00 CNY : 开源不易，支持一下vnote
 1. *辉, 15.00 CNY : 群聊用@好，期待新版本
 1. R*I, 20.00 CNY : vnote不错 希望能持续更新维护
+1. Chris...neck, 6.30 USD : Thanks for making the vnote app and releasing it open source.
+1. Chris...od, 30.00 GBP: Donation for vnote! Thanks for an excellent tool. A few more features and this will be my perfect note editor!
